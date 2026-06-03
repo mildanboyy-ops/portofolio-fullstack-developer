@@ -1,0 +1,222 @@
+
+> frontend@0.1.0 build
+> next build
+
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/pc-11/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/pc-11/portofolio-Fullstack-Development-frontend/package-lock.json
+
+▲ Next.js 16.2.7 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 9 errors:
+./portofolio-Fullstack-Development-frontend/src/components/sections/contact.tsx:11:1
+Module not found: Can't resolve '@/components/ui/form'
+  [90m 9 |[0m
+  [90m10 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+[31m[1m>[0m [90m11 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m12 |[0m   [33mForm[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m13 |[0m   [33mFormControl[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m14 |[0m   [33mFormField[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m15 |[0m   [33mFormItem[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m16 |[0m   [33mFormLabel[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m17 |[0m   [33mFormMessage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m18 |[0m } [36mfrom[0m [32m"@/components/ui/form"[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m19 |[0m [36mimport[0m { [33mInput[0m } [36mfrom[0m [32m"@/components/ui/input"[0m
+  [90m20 |[0m [36mimport[0m { [33mTextarea[0m } [36mfrom[0m [32m"@/components/ui/textarea"[0m
+  [90m21 |[0m [36mimport[0m { [33mCard[0m, [33mCardContent[0m } [36mfrom[0m [32m"@/components/ui/card"[0m
+
+Import map: aliased to relative './src/components/ui/form' inside of [project]/portofolio-Fullstack-Development-frontend
+
+
+Import trace:
+  Server Component:
+    ./portofolio-Fullstack-Development-frontend/src/components/sections/contact.tsx
+    ./portofolio-Fullstack-Development-frontend/src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1
+Export Github doesn't exist in target module
+  [90m 5 |[0m ... { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m 6 |[0m ... [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+[31m[1m>[0m [90m 7 |[0m ... { [33mDownload[0m, [33mArrowRight[0m, [33mGithub[0m, [33mLinkedin[0m, [33mTwitter[0m } [36mfrom[0m [32m"lucide-r...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ... { [33mAvatar[0m, [33mAvatarFallback[0m, [33mAvatarImage[0m } [36mfrom[0m [32m"@/components/ui/avatar"[0m
+  [90m 9 |[0m ...
+  [90m10 |[0m ... [36mfunction[0m [33mHeroSection[0m() {
+
+The export Github was not found in module [project]/portofolio-Fullstack-Development-frontend/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx
+    ./portofolio-Fullstack-Development-frontend/src/app/page.tsx
+
+
+./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1
+Export Github doesn't exist in target module
+  [90m 5 |[0m ... { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m 6 |[0m ... [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+[31m[1m>[0m [90m 7 |[0m ... { [33mDownload[0m, [33mArrowRight[0m, [33mGithub[0m, [33mLinkedin[0m, [33mTwitter[0m } [36mfrom[0m [32m"lucide-r...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ... { [33mAvatar[0m, [33mAvatarFallback[0m, [33mAvatarImage[0m } [36mfrom[0m [32m"@/components/ui/avatar"[0m
+  [90m 9 |[0m ...
+  [90m10 |[0m ... [36mfunction[0m [33mHeroSection[0m() {
+
+The export Github was not found in module [project]/portofolio-Fullstack-Development-frontend/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx
+    ./portofolio-Fullstack-Development-frontend/src/app/page.tsx
+
+
+./portofolio-Fullstack-Development-frontend/src/components/sections/projects.tsx:8:1
+Export Github doesn't exist in target module
+  [90m 6 |[0m [36mimport[0m { [33mBadge[0m } [36mfrom[0m [32m"@/components/ui/badge"[0m
+  [90m 7 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { [33mGithub[0m, [33mExternalLink[0m, [33mLayers[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+  [90m10 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m
+  [90m11 |[0m
+
+The export Github was not found in module [project]/portofolio-Fullstack-Development-frontend/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./portofolio-Fullstack-Development-frontend/src/components/sections/projects.tsx
+    ./portofolio-Fullstack-Development-frontend/src/app/page.tsx
+
+
+./portofolio-Fullstack-Development-frontend/src/components/sections/projects.tsx:8:1
+Export Github doesn't exist in target module
+  [90m 6 |[0m [36mimport[0m { [33mBadge[0m } [36mfrom[0m [32m"@/components/ui/badge"[0m
+  [90m 7 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { [33mGithub[0m, [33mExternalLink[0m, [33mLayers[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+  [90m10 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m
+  [90m11 |[0m
+
+The export Github was not found in module [project]/portofolio-Fullstack-Development-frontend/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./portofolio-Fullstack-Development-frontend/src/components/sections/projects.tsx
+    ./portofolio-Fullstack-Development-frontend/src/app/page.tsx
+
+
+./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1
+Export Linkedin doesn't exist in target module
+  [90m 5 |[0m ... { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m 6 |[0m ... [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+[31m[1m>[0m [90m 7 |[0m ... { [33mDownload[0m, [33mArrowRight[0m, [33mGithub[0m, [33mLinkedin[0m, [33mTwitter[0m } [36mfrom[0m [32m"lucide-r...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ... { [33mAvatar[0m, [33mAvatarFallback[0m, [33mAvatarImage[0m } [36mfrom[0m [32m"@/components/ui/avatar"[0m
+  [90m 9 |[0m ...
+  [90m10 |[0m ... [36mfunction[0m [33mHeroSection[0m() {
+
+The export Linkedin was not found in module [project]/portofolio-Fullstack-Development-frontend/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx
+    ./portofolio-Fullstack-Development-frontend/src/app/page.tsx
+
+
+./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1
+Export Linkedin doesn't exist in target module
+  [90m 5 |[0m ... { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m 6 |[0m ... [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+[31m[1m>[0m [90m 7 |[0m ... { [33mDownload[0m, [33mArrowRight[0m, [33mGithub[0m, [33mLinkedin[0m, [33mTwitter[0m } [36mfrom[0m [32m"lucide-r...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ... { [33mAvatar[0m, [33mAvatarFallback[0m, [33mAvatarImage[0m } [36mfrom[0m [32m"@/components/ui/avatar"[0m
+  [90m 9 |[0m ...
+  [90m10 |[0m ... [36mfunction[0m [33mHeroSection[0m() {
+
+The export Linkedin was not found in module [project]/portofolio-Fullstack-Development-frontend/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx
+    ./portofolio-Fullstack-Development-frontend/src/app/page.tsx
+
+
+./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1
+Export Twitter doesn't exist in target module
+  [90m 5 |[0m ... { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m 6 |[0m ... [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+[31m[1m>[0m [90m 7 |[0m ... { [33mDownload[0m, [33mArrowRight[0m, [33mGithub[0m, [33mLinkedin[0m, [33mTwitter[0m } [36mfrom[0m [32m"lucide-r...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ... { [33mAvatar[0m, [33mAvatarFallback[0m, [33mAvatarImage[0m } [36mfrom[0m [32m"@/components/ui/avatar"[0m
+  [90m 9 |[0m ...
+  [90m10 |[0m ... [36mfunction[0m [33mHeroSection[0m() {
+
+The export Twitter was not found in module [project]/portofolio-Fullstack-Development-frontend/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx
+    ./portofolio-Fullstack-Development-frontend/src/app/page.tsx
+
+
+./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1
+Export Twitter doesn't exist in target module
+  [90m 5 |[0m ... { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m 6 |[0m ... [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+[31m[1m>[0m [90m 7 |[0m ... { [33mDownload[0m, [33mArrowRight[0m, [33mGithub[0m, [33mLinkedin[0m, [33mTwitter[0m } [36mfrom[0m [32m"lucide-r...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ... { [33mAvatar[0m, [33mAvatarFallback[0m, [33mAvatarImage[0m } [36mfrom[0m [32m"@/components/ui/avatar"[0m
+  [90m 9 |[0m ...
+  [90m10 |[0m ... [36mfunction[0m [33mHeroSection[0m() {
+
+The export Twitter was not found in module [project]/portofolio-Fullstack-Development-frontend/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx
+    ./portofolio-Fullstack-Development-frontend/src/app/page.tsx
+
+
+    at <unknown> (./portofolio-Fullstack-Development-frontend/src/components/sections/contact.tsx:11:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1)
+    at <unknown> (./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1)
+    at <unknown> (./portofolio-Fullstack-Development-frontend/src/components/sections/projects.tsx:8:1)
+    at <unknown> (./portofolio-Fullstack-Development-frontend/src/components/sections/projects.tsx:8:1)
+    at <unknown> (./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1)
+    at <unknown> (./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1)
+    at <unknown> (./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1)
+    at <unknown> (./portofolio-Fullstack-Development-frontend/src/components/sections/hero.tsx:7:1)
